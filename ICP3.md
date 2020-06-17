@@ -28,8 +28,8 @@ When you win and other's lose:
 
 RWD Page:
 
-![](https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Web_ICP3/Documentation/RWD.png)
+![](https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Web_ICP3/Documentation/RWD%20(1).png)
 
 After minimizing the screen:
 
-![](https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Web_ICP3/Documentation/RWD2.png)
+![](https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Web_ICP3/Documentation/RWD%20(2).png)
