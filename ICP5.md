@@ -12,11 +12,11 @@
 
 Home:
 
-![](https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Web_ICP5/Documentation/Home%20(1).png)
+![](https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Web_ICP5/Documentation/Home.png)
 
 Tasks Entered:
 
-![](https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Web_ICP5/Documentation/Task.png)
+![](https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Web_ICP5/Documentation/List.png)
 
 Removing Tasks:
 
@@ -26,8 +26,16 @@ Removing Tasks:
 
 * Designed a basic countdown timer using angular, which provides a continuously decrementing display of the months, days, hours, minutes, and seconds to a user-entered event.
 
-Timer:
+Timer: Selecting date:
 
-![](https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Web_ICP5/Documentation/Web%20page.png)
+![](https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Web_ICP5/Documentation/home2.png)
+
+Countdown:
+
+![](https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Web_ICP5/Documentation/Countdown.png)
+
+
+
+
 
 
