@@ -9,6 +9,10 @@
 
 **Home page:**
 
+
+
+**Search Recipes:**
+
 **Recipes & Restaurants:**
 
 **Navigation page:**
