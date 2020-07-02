@@ -6,3 +6,18 @@
 
 ***
 
+Adding a book to the list:
+
+![](https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Adding.png)
+
+Book List:
+
+![](https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Book%20List.png)
+
+Deletion of a book:
+
+![]( https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Deletion.png)
+
+Edited:
+
+https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Edited.png
