@@ -20,4 +20,4 @@ Deletion of a book:
 
 Edited:
 
-https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Edited.png
+![](https://github.com/Sreevallitata/2020-Web-Mobile-Programming/blob/master/Edited.png)
