@@ -1,6 +1,6 @@
 # **WELCOME TO MOBILE PROGRAMMING ICP1**
 
-### **Objective: **
+### **Objective:**
 ###  Create a basic login application
 
 
