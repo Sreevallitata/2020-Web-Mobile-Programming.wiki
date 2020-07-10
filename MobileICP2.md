@@ -1,7 +1,7 @@
 # **WELCOME TO MOBILE PROGRAMMING ICP2**
 
 ## **Objective:** 
-## * Creating a Pizza ordering app
+## Creating a Pizza ordering app
 
 ***
 
