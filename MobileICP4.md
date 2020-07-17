@@ -1,6 +1,6 @@
 # **WELCOME TO MOBILE PROGRAMMING ICP4**
 
-**OBJECTIVE: **
+### **OBJECTIVE: **
 
 Designing an application that has different hardware components of the Android system(location, camera, microphone, Accelerometer, Gyroscope).
 
